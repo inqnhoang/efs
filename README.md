@@ -1,4 +1,4 @@
-# Distributed File System
+# Emulated File System
 
 64 blocks * 512 byte Emulated File System
 Extending it to apply distributed systems concepts modeling fault tolerance within 3 file system server nodes
